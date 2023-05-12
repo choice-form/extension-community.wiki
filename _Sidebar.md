@@ -1,1 +1,3 @@
-- [首页](home.md)
+- [首页](Home)
+  - [扩展简介](Introduction)
+  - [快速开始](Get-started)
