@@ -7,3 +7,5 @@
 - [扩展简介](Introduction)
   - [扩展与数据安全](Data-security)
 - [快速开始](Get-started)
+- [API]
+  - [工作空间](API-workspace)

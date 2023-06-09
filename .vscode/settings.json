@@ -1,4 +1,7 @@
 {
   "eslint.enable": false,
+  "markdown.copyFiles.destination": {
+    "/**/*": "images"
+  },
   "prettier.enable": false,
 }
