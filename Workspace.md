@@ -1,4 +1,4 @@
-# API - Workspace
+# Model - Workspace
 
 <details>
   <summary>
@@ -32,5 +32,18 @@
   const workspace = useWorkspace(['activeDatasheet'])
   ```
 
-  关于 `workspace.activeDatasheet` 的详情，请参考 [API - Datasheet](API-datasheet)。
+  关于 `workspace.activeDatasheet` 的详情，请参考 [API - Datasheet](Datasheet)。
+</details>
+
+<details>
+  <summary>
+    <code>workspace.orderedFields</code>
+    <strong>工作空间当前选中的数据表中的有序字段列表</strong>
+  </summary>
+
+  这个字段列表反应了数据表中字段的当前排序，并且可以通过 `useWorkspace(['orderedFields'])` 实时订阅它的更新。更详细的例子请参考 [`useSelection` 文档](Use-selection)。
+
+  ```tsx
+  const workspace = useWorkspace(['orderedFields'])
+  ```
 </details>
