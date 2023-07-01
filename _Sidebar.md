@@ -5,5 +5,6 @@
 - [Model]
   - [工作空间](Workspace)
   - [选择状态](Selection)
+  - [KV Store](KVStore)
 - [React]
   - [`useSelection`](Use-selection)
