@@ -14,7 +14,7 @@ const { kvStore } = useSDK()
 
 <details>
   <summary>
-    <code>getStore<Data>(): Promise<{ data: Data }></code>
+    <code>getStore&lt;Data&gt;(): Promise<{ data: Data }></code>
   </summary>
 
   `getStore` 方法用于一次性获取保存在 KV Store 的全部数据。如果只想获取一部分数据，可以使用后文的 `get` 方法代替。
@@ -86,7 +86,7 @@ const { kvStore } = useSDK()
 
 <details>
   <summary>
-    <code>get<Data>(query: string): Promise<{ data: Data }></code>
+    <code>get&lt;Data&gt;(query: string): Promise<{ data: Data }></code>
   </summary>
 
   `get` 方法用于获取保存在 KV Store 的指定数据，入參 `query` 用于指定要获取的数据的键名。
@@ -105,7 +105,7 @@ const { kvStore } = useSDK()
 
 <details>
   <summary>
-    <code>set<Data>(mutations: { query: string; value: unknown }[]): Promise<{ data: Data }></code>
+    <code>set&lt;Data&gt;(mutations: { query: string; value: unknown }[]): Promise<{ data: Data }></code>
   </summary>
 
   `set` 方法用于更新保存在 KV Store 的指定数据，入參 `mutations` 是数组，可传入多个待更新的数据实现批量更新。
@@ -128,7 +128,7 @@ const { kvStore } = useSDK()
 
 <details>
   <summary>
-    <code>subscribe<Data>(id: string, options: { keys: string[]; callback(data: Data): void })</code>
+    <code>subscribe&lt;Data&gt;(id: string, options: { keys: string[]; callback(data: Data): void })</code>
   </summary>
 
   `subscribe` 主要用来订阅设置的更新，这常用于在后台监听设置的变化。它的入參分别是：
